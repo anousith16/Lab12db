@@ -1,0 +1,274 @@
+/* src/components/ReservationManager.css */
+
+.rm-container {
+  max-width: 1280px;
+  margin: 2.5rem auto;
+  padding: 0 2rem;
+}
+
+/* Header & Refresh Button */
+.rm-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--navy-deep);
+  padding-bottom: 10px;
+}
+
+.rm-header-title {
+  margin: 0;
+  font-size: 1.4rem;
+  color: var(--navy-deep);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.rm-refresh-btn {
+  background: #ffffff;
+  color: var(--navy-brand);
+  border: 1px solid var(--navy-brand);
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+.rm-refresh-btn:hover {
+  background: var(--navy-tint);
+}
+
+/* Alert Boxes (ซอฟต์ลง ไม่ทำลายโทนเว็บ) */
+.rm-alert {
+  padding: 14px 20px;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+.rm-alert-error {
+  border: 1px solid #fca5a5;
+  background: #fff5f5;
+  color: #b91c1c;
+}
+.rm-alert-success {
+  border: 1px solid #86efac;
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+/* Card & Form Container */
+.rm-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2.2rem;
+  margin-bottom: 2.5rem;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.rm-card-title {
+  margin: 0 0 1.8rem;
+  color: var(--navy-deep);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.rm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.rm-label {
+  font-weight: 600;
+  font-size: 0.82rem;
+  color: var(--navy-brand);
+  display: flex;
+  flex-direction: column;
+}
+
+.rm-input {
+  margin-top: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: #ffffff;
+  color: var(--navy-deep);
+}
+
+/* Action Buttons */
+.rm-form-actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 0.8rem;
+  justify-content: flex-end;
+}
+
+.rm-submit-btn {
+  background: var(--navy-brand);
+  color: #ffffff;
+  border: 1px solid var(--navy-brand);
+  padding: 11px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.88rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.rm-submit-btn:hover {
+  background: var(--navy-deep);
+  border-color: var(--navy-deep);
+}
+
+.rm-cancel-btn {
+  background: #ffffff;
+  color: var(--text-muted);
+  border: 1px solid var(--border-color);
+  padding: 11px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+.rm-cancel-btn:hover {
+  background: #f8fafc;
+  color: var(--navy-deep);
+}
+
+/* Feedback Interaction */
+button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+/* Filter Bar */
+.rm-filter-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1.2rem;
+}
+
+/* Minimalist Table Style */
+.rm-table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid var(--navy-brand); /* ใช้ขอบสีน้ำเงินเข้มเพื่อความคมชัด */
+}
+
+.rm-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.rm-th {
+  text-align: left;
+  padding: 14px 18px;
+  background: var(--navy-brand); /* หัวตารางเป็นสีน้ำเงินเข้ม */
+  color: #ffffff;                /* ตัวอักษรหัวตารางสีขาว */
+  font-weight: 600;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rm-tr {
+  border-bottom: 1px solid var(--border-color);
+}
+.rm-tr:hover {
+  background-color: var(--navy-tint); /* ไฮไลต์แถวด้วยสีฟ้าอ่อนจางๆ */
+}
+
+.rm-td {
+  padding: 14px 18px;
+  vertical-align: middle;
+  color: var(--navy-deep);
+}
+
+.rm-id-badge {
+  background: var(--navy-tint);
+  color: var(--navy-brand);
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+}
+
+/* Table Actions (Edit / Delete) */
+.rm-action-btn {
+  border: 1px solid var(--border-color);
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 6px;
+  background: #ffffff;
+  color: var(--navy-light);
+  font-size: 0.8rem;
+}
+.rm-btn-edit:hover {
+  background: var(--navy-brand);
+  color: #ffffff;
+  border-color: var(--navy-brand);
+}
+.rm-btn-delete:hover {
+  background: #dc2626;
+  color: #ffffff;
+  border-color: #dc2626;
+}
+
+/* Overlay & Delete Modal */
+.rm-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 19, 41, 0.4); /* ใช้ Overlay โทนสีน้ำเงินหม่น */
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.rm-modal {
+  background: #ffffff;
+  padding: 2.2rem;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 88%;
+  box-shadow: 0 20px 40px rgba(11, 19, 41, 0.15);
+  border: 1px solid var(--border-color);
+}
+
+.rm-modal h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+}
+
+.rm-modal .rm-btn-delete {
+  background: #dc2626;
+  color: white;
+  border: none;
+}
+.rm-modal .rm-btn-delete:hover {
+  background: #b91c1c;
+}
+
+/* Spinner */
+.rm-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid white;
+  border-radius: 50%;
+  display: inline-block;
+  animation: spin 0.6s linear infinite;
+}

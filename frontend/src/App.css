@@ -1,0 +1,21 @@
+/* src/App.css */
+.app-header {
+  background: var(--navy-gradient); /* พื้นหลังน้ำเงินเข้มหรูหรา */
+  color: #ffffff;                   /* ตัวอักษรสีขาวบริสุทธิ์ */
+  padding: 22px 40px;
+  text-align: left;
+  box-shadow: 0 2px 10px rgba(11, 19, 41, 0.08);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.app-main {
+  background-color: #ffffff;
+  min-height: calc(100vh - 80px);
+  padding-bottom: 4rem;
+}

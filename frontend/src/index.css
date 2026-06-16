@@ -1,0 +1,44 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Navy Blue & White Theme */
+  --navy-deep: #0b1329;       /* สีกรมท่าเข้มมาก สำหรับข้อความหลักและจุดเน้น */
+  --navy-brand: #1c2541;      /* สีน้ำเงินเข้มหลัก สำหรับปุ่มและ Header */
+  --navy-light: #3a506b;      /* สีน้ำเงินโทนกลาง */
+  --navy-tint: #f0f4f8;       /* สีฟ้า-เทาอ่อนมากๆ สำหรับพื้นหลังองค์ประกอบ */
+  
+  --bg-primary: #ffffff;      /* เปลี่ยนพื้นหลังหลักของเว็บเป็นสีขาว */
+  --bg-card: #ffffff;
+  
+  --text-main: #0b1329;       /* ข้อความสีน้ำเงินเข้ม */
+  --text-muted: #4a5568;      /* ข้อความสีเทาเข้ม */
+  --border-color: #e2e8f0;    /* เส้นขอบสีเทาอ่อนสะอาดตา */
+  
+  /* Gradients */
+  --navy-gradient: linear-gradient(135deg, #1c2541 0%, #0b1329 100%);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+input, select, button {
+  font-family: inherit;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--navy-light) !important;
+  box-shadow: 0 0 0 3px rgba(28, 37, 65, 0.1) !important;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
